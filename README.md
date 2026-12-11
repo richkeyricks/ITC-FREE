@@ -501,3 +501,23 @@ This work took a very long time: research, building, testing, breaking, and rebu
 [![FOLLOW RichKeyRick](https://img.shields.io/badge/FOLLOW_RichKeyRick-00C2FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/richkeyricks)
 
 Source and attribution: original work by **T. Ricky Husny (RichKeyRick)**, https://richkeyrick.com. If you reuse this work, keep the attribution and link back to this repository.
+
+<p align="center"><a href="https://github.com/richkeyricks/ITC-FREE"><img src="https://raw.githubusercontent.com/richkeyricks/adsense-adsterra-publisher-skill/main/assets/star-months-of-nights.webp" width="72%" alt="Months of sleepless nights, one star"></a></p>
+
+```mermaid
+flowchart TD
+A[User] --> B[RichKeyRick System] --> C[Result]
+```
+```mermaid
+sequenceDiagram
+User->>System: Request
+System-->>User: Result
+```
+```mermaid
+stateDiagram-v2
+[*] --> Ready
+Ready --> Working
+Working --> Done
+```
+
+Copyright T. Ricky Husny (RichKeyRick).
